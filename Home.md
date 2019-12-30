@@ -1,9 +1,11 @@
 # C++ Handbook with Code Samples
 
+[Hello World Program](#hello-world)  
 [Compilation Process](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Compilation-Process)  
-[Code Formatting]()
-[C++ Statements]()
-[Hello World Program](#hello-world)
+[Code Formatting](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Code-Formatting)  
+[C++ Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Statements)  
+[Numeric Data]()  
+
 
 ---
 
