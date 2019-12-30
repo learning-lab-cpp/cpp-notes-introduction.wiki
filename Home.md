@@ -6,6 +6,7 @@
 [C++ Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Statements)  
 [Numeric Data]()  
 [Character data]()  
+[Other Data Types]()  
 
 
 
