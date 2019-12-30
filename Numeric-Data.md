@@ -1,6 +1,6 @@
 # Numeric Data
 
-Following table represents numeric data types in C++. Note: the type names that start with a __ character are considered non-standard types.
+C++ contains intrinsic data types to store numeric values in your application code. Note: The type names that start with a __ character are considered non-standard types.
 
 |Type Name   |Bytes   |Alias   |Range   |
 |:---:|:---:|:---:|:---:|
