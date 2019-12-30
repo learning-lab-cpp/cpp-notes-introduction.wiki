@@ -5,6 +5,8 @@
 [Code Formatting](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Code-Formatting)  
 [C++ Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Statements)  
 [Numeric Data]()  
+[Character data]()  
+
 
 
 ---
