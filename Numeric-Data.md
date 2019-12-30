@@ -3,7 +3,7 @@
 Following table represents numeric data types in C++. Note: the type names that start with a __ character are considered non-standard types.
 
 |Type Name   |Bytes   |Alias   |Range   |
-|---|---|---|---|
+|:---:|:---:|:---:|:---:|
 |int   |4   |signed   |–2,147,483,648 to 2,147,483,647   |
 |unsigned int   |4   |unsigned int   |0 to 4,294,967,295   |
 |__int8   |1   |char   |-128 to 127   |
