@@ -7,8 +7,9 @@
 [Numeric Data]()  
 [Character data]()  
 [Other Data Types]()  
-
-
+[Choosing Data Types]()  
+[Variables]()  
+[Constants]()  
 
 ---
 
