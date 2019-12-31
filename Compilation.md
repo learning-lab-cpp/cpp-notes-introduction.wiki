@@ -11,3 +11,34 @@
 ## Linker
 - Takes object files, links them into an executable program.
 - Ensures that all of the promises to the compiler are kept.
+
+# Compilation and Debug Commands
+
+```bash
+# compile source file
+$ g++ -g -Wall main.cpp
+
+# run executable file
+$ ./a.exe
+
+# launch debuger
+$ gdb a.exe
+
+# list code
+$ list
+
+# set a breakpoint at line 1
+$ b 1
+
+# run programm
+$ r
+
+# go next
+$ n
+
+# print value
+$ print var
+
+# quit
+$ q
+```
