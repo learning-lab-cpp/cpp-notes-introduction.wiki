@@ -8,4 +8,11 @@ When you declare a constant in C++, you must assign a literal value to that cons
     * Saves you from errors of thought
     * Allows optimizations at compile time
 * Get const right from the beginning - very hard to add later
-* Use const everywhere you can
+* Use const everywhere you can  
+
+*Constant Declaration*
+
+```cpp
+const int i{1};
+int const i{2};
+```
