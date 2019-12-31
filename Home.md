@@ -10,7 +10,7 @@
 [Choosing Data Types]()  
 [Variables]()  
 [Constants]()  
-
+[Links](#links)
 ---
 
 ## Hello World
@@ -24,4 +24,7 @@ int main()
     return 0;
 }
 ```
-[Source code](https://github.com/learning-lab-cpp/cpp-handbook/tree/master/src/HelloWorld)
+[Source code](https://github.com/learning-lab-cpp/cpp-handbook/tree/master/src/HelloWorld)  
+
+## Links
+[C++ International Standard](https://isocpp.org/files/papers/N3690.pdf)
