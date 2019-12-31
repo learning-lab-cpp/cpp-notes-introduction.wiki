@@ -10,6 +10,7 @@
 [Choosing Data Types]()  
 [Variables]()  
 [Constants]()  
+[Type Conversions]()  
 [Links](#links)
 
 ---
