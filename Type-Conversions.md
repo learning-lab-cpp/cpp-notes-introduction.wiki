@@ -38,3 +38,5 @@ double dbl;
 ch = static_cast<char>(i);   // int to char
 dbl = static_cast<double>(f);   // float to double
 ```
+
+[Code](https://github.com/learning-lab-cpp/cpp-handbook/tree/master/src/TypeConversions)
