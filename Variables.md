@@ -9,6 +9,8 @@ int myVar = 0;
 int yourVar{1};
 ```
 
+[Code](https://github.com/learning-lab-cpp/cpp-handbook/tree/master/src/Variables)  
+
 C++ has some restrictions around identifiers that you need to be aware of.  
 
 First off, identifiers are case-sensitive because C++ is a case-sensitive language. That means that identifiers such as myVar, _myVar, and myvar, are considered different identifiers.  
