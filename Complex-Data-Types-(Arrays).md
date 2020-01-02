@@ -67,4 +67,4 @@ for (int i = 0; i < 5; i++)
 }
 ```
 
-[Code]()
+[Code](https://github.com/learning-lab-cpp/cpp-handbook/tree/master/src/Arrays)
