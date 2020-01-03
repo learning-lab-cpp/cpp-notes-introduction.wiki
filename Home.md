@@ -12,7 +12,8 @@
 [Constants](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Constants)  
 [Type Conversions](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Type-Conversions)  
 [Complex Data Types (Arrays)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Arrays))  
-[Complex Data Types (Strings)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Strings)  
+[Complex Data Types (Strings)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Strings))  
+[Complex Data Types (Structures)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Structures))  
 [Links](#links)
 
 ---
