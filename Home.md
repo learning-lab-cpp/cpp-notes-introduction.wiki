@@ -14,6 +14,8 @@
 [Complex Data Types (Arrays)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Arrays))  
 [Complex Data Types (Strings)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Strings))  
 [Complex Data Types (Structures)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Structures))  
+[Complex Data Types (Unions)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Unions))  
+[Complex Data Types (Enumerations)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Enumerations))  
 [Links](#links)
 
 ---
