@@ -24,8 +24,7 @@
 [Operators](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Operators)  
 [Decision Structures](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Decision-Structures)  
 [if Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/if-Statements)  
-
-
+[switch Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/switch-Statements)  
 
 ## Links
 [C++ International Standard](https://isocpp.org/files/papers/N3690.pdf)
