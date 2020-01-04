@@ -1,9 +1,12 @@
 # C++ Handbook with Code Samples
 
-[Hello World Program](#hello-world)  
+## Basics
+[Hello World](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Hello-World)  
 [Compilation Process](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Compilation-Process)  
 [Code Formatting](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Code-Formatting)  
 [C++ Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Statements)  
+
+## Data Types, Variables and Constants
 [Numeric Data](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Numeric-Data)  
 [Character data](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Character-Data)  
 [Other Data Types](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Other-Data-Types)  
@@ -16,22 +19,9 @@
 [Complex Data Types (Structures)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Structures))  
 [Complex Data Types (Unions)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Unions))  
 [Complex Data Types (Enumerations)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Enumerations))  
-[Links](#links)
 
----
+## C++ Operators
 
-## Hello World
-```cpp
-#include <iostream>
-
-int main()
-{
-    std::cout << "Hello World!";
-    
-    return 0;
-}
-```
-[Source code](https://github.com/learning-lab-cpp/cpp-handbook/tree/master/src/HelloWorld)  
 
 ## Links
 [C++ International Standard](https://isocpp.org/files/papers/N3690.pdf)
