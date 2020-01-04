@@ -21,6 +21,10 @@
 [Complex Data Types (Enumerations)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Enumerations))  
 
 ## C++ Operators
+[Operators](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Operators)  
+[Decision Structures](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Decision-Structures)  
+[if Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/if-Statements)  
+
 
 
 ## Links
