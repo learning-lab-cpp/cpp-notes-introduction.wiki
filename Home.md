@@ -37,6 +37,7 @@
 
 ## Functions and Objects
 [Introduction to Functions](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Introduction-to-Functions)  
+[Function Prototypes](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Function-Prototypes)  
 
 
 ## Links
