@@ -2,7 +2,7 @@
 
 ## Basics
 [Hello World](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Hello-World)  
-[Compilation Process](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Compilation-Process)  
+[Compilation Process](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Compilation)  
 [Code Formatting](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Code-Formatting)  
 [C++ Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Statements)  
 
@@ -25,6 +25,7 @@
 [Decision Structures](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Decision-Structures)  
 [if Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/if-Statements)  
 [switch Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/switch-Statements)  
+[The Conditional (Ternary) Operator](https://github.com/learning-lab-cpp/cpp-handbook/wiki/The-Conditional-(Ternary)-Operator)  
 
 ## Links
 [C++ International Standard](https://isocpp.org/files/papers/N3690.pdf)
