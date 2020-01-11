@@ -31,6 +31,7 @@
 ### Repetition Statements
 [Repetition Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Repetition-Statements)  
 [for Loops](https://github.com/learning-lab-cpp/cpp-handbook/wiki/for-Loops)  
+[while Loops](https://github.com/learning-lab-cpp/cpp-handbook/wiki/while-Loops)  
 
 ## Links
 [C++ International Standard](https://isocpp.org/files/papers/N3690.pdf)
