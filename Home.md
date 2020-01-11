@@ -6,7 +6,7 @@
 [Code Formatting](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Code-Formatting)  
 [C++ Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Statements)  
 
-## Data Types, Variables and Constants
+## Data Types, Variables and Constants, Complex Data Types
 [Numeric Data](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Numeric-Data)  
 [Character data](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Character-Data)  
 [Other Data Types](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Other-Data-Types)  
@@ -20,12 +20,17 @@
 [Complex Data Types (Unions)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Unions))  
 [Complex Data Types (Enumerations)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Enumerations))  
 
-## C++ Operators
+## Control Statements
+### C++ Operators
 [Operators](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Operators)  
+### Decision Statements 
 [Decision Structures](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Decision-Structures)  
 [if Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/if-Statements)  
 [switch Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/switch-Statements)  
 [The Conditional (Ternary) Operator](https://github.com/learning-lab-cpp/cpp-handbook/wiki/The-Conditional-(Ternary)-Operator)  
+### Repetition Statements
+[Repetition Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Repetition-Statements)  
+
 
 ## Links
 [C++ International Standard](https://isocpp.org/files/papers/N3690.pdf)
