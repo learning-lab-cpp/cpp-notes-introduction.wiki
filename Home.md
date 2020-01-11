@@ -33,7 +33,11 @@
 [for Loops](https://github.com/learning-lab-cpp/cpp-handbook/wiki/for-Loops)  
 [while Loops](https://github.com/learning-lab-cpp/cpp-handbook/wiki/while-Loops)  
 [do Loops](https://github.com/learning-lab-cpp/cpp-handbook/wiki/do-Loops)  
-[Nesting Loops]()
+[Nesting Loops](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Nesting-Loops)
+
+## Functions and Objects
+[Introduction to Functions](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Introduction-to-Functions)  
+
 
 ## Links
 [C++ International Standard](https://isocpp.org/files/papers/N3690.pdf)
