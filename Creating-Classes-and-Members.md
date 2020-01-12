@@ -15,7 +15,7 @@ class Rectangle
 public:
     int _width;
     int _height;
-};
+}; // <-- semicolon
 ```
 
 Here we have declared a class called `Rectangle` and given it two public member variables called `_width` and `_height`, that will be used to represent the width and height of our rectangle. Note that they are accessible directly because they are public, as a result of the `public:` modifier.  
