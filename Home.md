@@ -40,6 +40,7 @@
 [Function Prototypes](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Function-Prototypes)  
 [Function Parameters](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Function-Parameters)
 [Inline Functions](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Inline-Functions)  
+[Storage Classes and Scope](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Storage-Classes-and-Scope)  
 
 ## Links
 [C++ International Standard](https://isocpp.org/files/papers/N3690.pdf)
