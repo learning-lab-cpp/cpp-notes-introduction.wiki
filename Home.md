@@ -1,4 +1,6 @@
 # C++ Handbook with Code Samples
+[Basics](#basics) | [Data Types](#data-types) | [Control Statements](#control-statements)
+[Functions and Objects](#functions-and-objects) | [Links](#links)
 
 ## Basics
 [Hello World](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Hello-World)  
@@ -20,6 +22,8 @@
 [Complex Data Types (Unions)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Unions))  
 [Complex Data Types (Enumerations)](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Enumerations))  
 
+[Top](C++-Handbook-with-Code-Samples)
+
 ## Control Statements
 ### C++ Operators
 [Operators](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Operators)  
@@ -36,11 +40,14 @@
 [Nesting Loops](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Nesting-Loops)
 
 ## Functions and Objects
+### Functions
 [Introduction to Functions](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Introduction-to-Functions)  
 [Function Prototypes](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Function-Prototypes)  
 [Function Parameters](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Function-Parameters)  
 [Inline Functions](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Inline-Functions)  
-[Storage Classes and Scope](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Storage-Classes-and-Scope)  
+[Storage Classes and Scope](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Storage-Classes-and-Scope)
+### Objects
+
 
 ## Links
 [C++ International Standard](https://isocpp.org/files/papers/N3690.pdf)
