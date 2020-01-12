@@ -30,3 +30,5 @@ This avoids the overhead of making a function call because the contents of the f
 * the inline keyword is a compiler directive that is a recommendation only.  The compiler may ignore your request and compile the function normally resulting in function calls anyway.
 * if you are using inline functions and change the function in anyway, the code needs to be recompiled because the code for that function will need to be updated in each location it was used.
 * use inline functions only for small functions that are used frequently, not for large functions.
+
+[Code](https://github.com/learning-lab-cpp/cpp-handbook/tree/master/src/InlineFunctions)
