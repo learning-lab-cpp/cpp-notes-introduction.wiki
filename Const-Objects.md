@@ -4,6 +4,8 @@ Recall that the keyword const was used to indicate that a data type you use in y
 
 _Code sample_
 
+main.cpp
+
 ```cpp
 Rectangle mutable_rectangle{3, 4};
 
@@ -12,7 +14,9 @@ Rectangle const immutable_rectangle{3, 4}
 int{immutable_rectangle.get_are()}; // Nope
 ```
 
-_Adding `const`_
+_Adding `const` to header file_
+
+Rectangle.h
 
 ```h
 class Rectangle
@@ -26,6 +30,8 @@ class Rectangle
     // ...
 };
 ```
+
+main.cpp
 
 ```cpp
 Rectangle mutable_rectangle{3, 4};
