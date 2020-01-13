@@ -57,6 +57,7 @@
 [Creating Classes and Members](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Creating-Classes-and-Members)  
 [Class Initialization](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Class-Initialization)  
 [Encapsulation and Constructors](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Encapsulation-and-Constructors)
+[Const Objects](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Const-Objects)  
 
 [Top](#cpp-handbook-with-code-samples)
 
