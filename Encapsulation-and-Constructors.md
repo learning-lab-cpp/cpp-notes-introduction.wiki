@@ -192,4 +192,4 @@ compiler command
 $ g++ Rectangle.cpp main.cpp
 ```
 
-[Code]()
+[Code](https://github.com/learning-lab-cpp/cpp-handbook/tree/master/src/Encapsulation)
