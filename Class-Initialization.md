@@ -18,14 +18,4 @@ _Initialization_
 }
 ```
 
-**Constructor**  
-* Always has the same name as the class
-* Does not return anything
-* Use `:` syntax to initialize member variables
-
-```cpp
-Rectangle(): _width{1}, _height{1}
-{}
-```
-
 [Code](https://github.com/learning-lab-cpp/cpp-handbook/tree/master/src/ClassDemo)
