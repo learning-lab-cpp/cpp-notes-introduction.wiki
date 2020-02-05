@@ -11,7 +11,7 @@ Rectangle mutable_rectangle{3, 4};
 
 Rectangle const immutable_rectangle{3, 4}
 
-int{immutable_rectangle.get_are()}; // Nope
+int{immutable_rectangle.get_area()}; // Nope
 ```
 
 _Adding `const` to header file_
@@ -38,6 +38,6 @@ Rectangle mutable_rectangle{3, 4};
 
 Rectangle const immutable_rectangle{3, 4}
 
-int{immutable_rectangle.get_are()}; // Okay!
+int{immutable_rectangle.get_area()}; // Okay!
 ```
 
