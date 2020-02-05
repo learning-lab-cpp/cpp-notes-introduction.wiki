@@ -8,7 +8,7 @@
 [Code Formatting](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Code-Formatting)  
 [C++ Statements](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Statements)  
 
-[Top](#cpp-handbook-with-code-samples)
+[Top](#cpp-notes-with-code-samples)
 
 ## Data Types
 ### Intrinsic Data Types
@@ -27,7 +27,7 @@
 [Unions](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Unions))  
 [Enumerations](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Complex-Data-Types-(Enumerations))  
 
-[Top](#cpp-handbook-with-code-samples)
+[Top](#cpp-notes-with-code-samples)
 
 ## Control Statements
 ### C++ Operators
@@ -44,7 +44,7 @@
 [do Loops](https://github.com/learning-lab-cpp/cpp-handbook/wiki/do-Loops)  
 [Nesting Loops](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Nesting-Loops)  
 
-[Top](#cpp-handbook-with-code-samples)
+[Top](#cpp-notes-with-code-samples)
 
 ## Functions and Objects
 ### Functions
@@ -59,9 +59,9 @@
 [Encapsulation and Constructors](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Encapsulation-and-Constructors)  
 [Const Objects](https://github.com/learning-lab-cpp/cpp-handbook/wiki/Const-Objects)  
 
-[Top](#cpp-handbook-with-code-samples)
+[Top](#cpp-notes-with-code-samples)
 
 ## Links
 [C++ International Standard](https://isocpp.org/files/papers/N3690.pdf)  
 
-[Top](#cpp-handbook-with-code-samples)
+[Top](#cpp-notes-with-code-samples)
